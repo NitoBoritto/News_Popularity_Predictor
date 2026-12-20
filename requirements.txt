@@ -11,3 +11,6 @@ statsmodels
 xgboost
 lightgbm
 imblearn
+torch
+
+// uv pip install -r requirements.txt --torch-backend=auto
